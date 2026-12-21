@@ -1,0 +1,336 @@
+# Recipe index data, rendered by cooking/recipes/2027-cards.html
+#
+# groups: sections of the page, in display order
+#   name:      (required) shown as a separator above the group's cards
+#   dishes:    one card per dish, in display order
+#   subgroups: (optional) list of {name, dishes}, shown after the group's
+#              own dishes, each with a smaller separator
+#
+# each dish:
+#   name:        (required)
+#   origins:     (optional) list of countries/cuisines, shown on the card
+#   tags:        (optional) short labels, e.g. tapa, banchan
+#   description: (optional) free text, shown on the card
+#   sources:     (optional) list of places to find a recipe for this dish,
+#                as free text; markdown links work, e.g.
+#                  - "Diana Kennedy, The Art of Mexican Cooking, p. 123"
+#                  - "[Serious Eats](https://www.seriouseats.com/...)"
+
+groups:
+  - name: France
+    dishes:
+      - name: Pot roast (pot-au-feu)
+        origins: [French]
+        sources:
+          - Julia Child
+      - name: Pork roast
+        origins: [French]
+        sources:
+          - Julia Child
+      - name: Poached pears in wine
+        origins: [French]
+        sources:
+          - Julia Child
+
+  - name: Spain
+    dishes:
+      - name: Marinated olives
+        origins: [Spanish]
+        tags: [tapa]
+        sources:
+          - José Andrés
+      - name: Roasted red peppers with sherry vinegar
+        origins: [Spanish]
+        tags: [tapa]
+        sources:
+          - José Andrés
+      - name: Fried bread and chorizo
+        origins: [Spanish]
+        tags: [tapa]
+        sources:
+          - José Andrés
+      - name: Patatas a la riojana
+        origins: [Spanish]
+        tags: [tapa]
+        sources:
+          - José Andrés
+      - name: Green beans with pine nuts
+        origins: [Spanish]
+        tags: [tapa]
+        sources:
+          - José Andrés
+      - name: Papas bravas
+        origins: [Spanish]
+        tags: [tapa]
+        sources:
+          - José Andrés
+      - name: Bacon-wrapped dates
+        origins: [Spanish]
+        tags: [tapa]
+      - name: Albóndigas (meatballs)
+        origins: [Spanish]
+        sources:
+          - Penelope Casas
+      - name: Baked rice
+        origins: [Spanish]
+        sources:
+          - Penelope Casas
+      - name: Roast pork with orange
+        origins: [Spanish]
+        sources:
+          - Penelope Casas
+
+  - name: Italy
+    dishes:
+      - name: Stuffed peppers
+        origins: [Italian]
+        sources:
+          - Giuliano Bugialli
+      - name: Pesto (Genovese style, pine nut)
+        origins: [Italian]
+        sources:
+          - Giuliano Bugialli
+      - name: Pot roast (stufato al Barolo)
+        origins: [Italian]
+        sources:
+          - Giuliano Bugialli
+    subgroups:
+      - name: Pasta
+        dishes:
+          - name: Spaghetti alla carbonara
+            origins: [Italian]
+            sources:
+              - Giuliano Bugialli
+          - name: Pasta with sausage-flavored sauce
+            origins: [Italian]
+            sources:
+              - Giuliano Bugialli
+          - name: Penne alla pizza
+            origins: [Italian]
+            sources:
+              - Giuliano Bugialli
+          - name: Bucatini with Sicilian pesto (almond)
+            origins: [Italian]
+            sources:
+              - Giuliano Bugialli
+          - name: Fusilli with broccoli
+            origins: [Italian]
+            sources:
+              - Giuliano Bugialli
+          - name: Bucatini all'arrabbiata (spicy tomato sauce)
+            origins: [Italian]
+            sources:
+              - Giuliano Bugialli
+          - name: Pasta with bell pepper sauce
+            origins: [Italian]
+            sources:
+              - Giuliano Bugialli
+          - name: Pasta with meat sauce, Lucca style (beef, pork, prosciutto)
+            origins: [Italian]
+            sources:
+              - Giuliano Bugialli
+      - name: Risotto
+        dishes:
+          - name: Risotto alla Milanese (Parmesan and saffron)
+            origins: [Italian]
+            sources:
+              - Giuliano Bugialli
+          - name: Asparagus risotto
+            origins: [Italian]
+            sources:
+              - Giuliano Bugialli
+          - name: Risotto with spinach and cream
+            origins: [Italian]
+            sources:
+              - Giuliano Bugialli
+
+  - name: Japan
+    dishes:
+      - name: Salmon with red miso
+        origins: [Japanese]
+        sources:
+          - Masaharu Morimoto
+      - name: Salmon with mushroom, butter, and soy
+        origins: [Japanese]
+        sources:
+          - Shizuo Tsuji
+      - name: Green beans with sesame
+        origins: [Japanese]
+        sources:
+          - Masaharu Morimoto
+      - name: Chicken teriyaki
+        origins: [Japanese]
+        sources:
+          - Masaharu Morimoto
+      - name: Mixed vegetable tempura
+        origins: [Japanese]
+        sources:
+          - Masaharu Morimoto
+      - name: Cucumber pickle
+        origins: [Japanese]
+        sources:
+          - Masaharu Morimoto
+
+  - name: Korea
+    dishes:
+      - name: Japchae (noodle stir fry)
+        origins: [Korean]
+        sources:
+          - Maangchi
+      - name: Kimchi jjigae (kimchi stew)
+        origins: [Korean]
+        sources:
+          - Maangchi
+      - name: Spicy stir-fried pork
+        origins: [Korean]
+        sources:
+          - Maangchi
+      - name: Spinach with garlic and sesame
+        origins: [Korean]
+        tags: [banchan]
+        sources:
+          - Maangchi
+      - name: Tteokbokki
+        origins: [Korean]
+        sources:
+          - Maangchi
+
+  - name: China
+    dishes:
+      - name: Stir-fried chicken with pear
+        origins: [Chinese]
+        sources:
+          - Eileen Yin-Fei Lo
+      - name: Pickled pear
+        origins: [Chinese]
+        sources:
+          - Eileen Yin-Fei Lo
+      - name: Congee (juk)
+        origins: [Chinese]
+        sources:
+          - Eileen Yin-Fei Lo
+      - name: Red-cooked pork shoulder
+        origins: [Chinese]
+        sources:
+          - Eileen Yin-Fei Lo
+      - name: Cold sesame noodles
+        origins: [Chinese]
+        sources:
+          - Eileen Yin-Fei Lo
+      - name: Stir-fried pork noodles
+        origins: [Chinese]
+        sources:
+          - Eileen Yin-Fei Lo
+      - name: Orange chicken
+        origins: [Chinese]
+        sources:
+          - Eileen Yin-Fei Lo
+      - name: General Tso's chicken
+        origins: [Chinese-American]
+        sources:
+          - J. Kenji López-Alt
+
+  - name: Thailand
+    dishes:
+      - name: Holy basil chicken (gai pad gra prao)
+        origins: [Thai]
+      - name: Holy basil beef (pad gra prao)
+        origins: [Thai]
+        sources:
+          - David Thume
+      - name: Stir-fried vegetables with garlic (asparagus or broccoli)
+        origins: [Thai]
+        sources:
+          - David Thume
+
+  - name: South Asia
+    dishes:
+      - name: Lamb rogan josh (royal curry with coconut milk and almond)
+        origins: [South Asian]
+        sources:
+          - Julie Sahni
+      - name: Paratha (layered buttery flatbread)
+        origins: [South Asian]
+        sources:
+          - Sohla El-Waylly
+      - name: Nihari ("Pakistani ropa vieja")
+        origins: [South Asian]
+
+  - name: Eastern Europe
+    dishes:
+      - name: Toasted pierogi
+        origins: [Polish]
+      - name: Latkes
+        origins: [Jewish]
+      - name: Borscht
+        origins: [Ukrainian]
+      - name: Meatballs
+        origins: [Georgian]
+        sources:
+          - Darra Goldstein
+      - name: Khachapuri
+        origins: [Georgian]
+        sources:
+          - Darra Goldstein
+      - name: Chicken tabaka ("brick-pressed chicken")
+        origins: [Georgian]
+        sources:
+          - Darra Goldstein
+
+  - name: Middle East
+    dishes:
+      - name: Chicken khoresh with walnut and pomegranate
+        origins: [Persian]
+      - name: Rhubarb khoresh with meat
+        origins: [Persian]
+        description: Can be made with lamb or beef.
+
+  - name: North Africa
+    dishes:
+      - name: Lamb tagine with raisins
+        origins: [Moroccan]
+        sources:
+          - Alain Jouhari
+
+  - name: Mexico
+    dishes:
+      - name: Handmade corn tortillas
+        origins: [Mexican]
+      - name: Handmade flour tortillas
+        origins: [Mexican]
+      - name: Chicken barbacoa
+        origins: [Mexican]
+        sources:
+          - Diana Kennedy
+      - name: Carnitas
+        origins: [Mexican]
+      - name: Chicken with tomatillo
+        origins: [Mexican]
+        sources:
+          - Diana Kennedy
+      - name: Salsa de chile de árbol
+        origins: [Mexican]
+        sources:
+          - Diana Kennedy
+      - name: Flank steak tacos
+        origins: [Tex-Mex]
+
+  - name: Peru
+    dishes:
+      - name: Tomatillo soup
+        origins: [Peruvian]
+        sources:
+          - Felipe Rojas-Lombardi
+      - name: Mashed sweet potato with ginger
+        origins: [Peruvian]
+        sources:
+          - Felipe Rojas-Lombardi
+      - name: Anticuchos (beef heart skewers)
+        origins: [Peruvian]
+        sources:
+          - Felipe Rojas-Lombardi
+
+  - name: Misc
+    dishes:
+      - name: Gruyère mac & cheese
+      - name: Roast rack of lamb

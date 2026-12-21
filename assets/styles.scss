@@ -501,6 +501,81 @@ code, pre {
   // highlight the section most recently jumped to
   .page-section:target > h2 { color: var(--active-section); }
 
+  // recipe index (cooking/recipes)
+  // group headings are slim labelled separators between runs of cards
+  .recipe-group > h2, .recipe-subgroup > h3 {
+    display: flex;
+    align-items: center;
+    gap: .75rem;
+    margin: 1.5rem 0 .75rem;
+    font-size: 1.1rem;
+    color: var(--alt-header);
+    &:before { content: unset; }
+    &:after {
+      content: "";
+      flex: 1;
+      border-top: 1px solid var(--border);
+    }
+  }
+  // subgroups are indented, with a lighter, dashed separator
+  .recipe-subgroup {
+    margin-left: 1rem;
+    > h3 {
+      margin-top: 1rem;
+      font-size: 1rem;
+      color: var(--weak-foreground);
+      &:after { border-top-style: dashed; }
+    }
+  }
+  .recipe-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 16rem), 1fr));
+    gap: 1rem;
+    margin-bottom: 1rem;
+  }
+  .recipe-card {
+    font-size: 16px;
+    padding: .75rem 1rem;
+    background: var(--hard-background);
+    border-left: 3px solid var(--border);
+    border-radius: 4px;
+    break-inside: avoid;
+    // highlight the card linked to, e.g. /cooking/recipes/2027-cards#khachapuri
+    &:target { outline: 2px solid var(--active-section); }
+
+    .recipe-card-title {
+      font-size: 1.25rem;
+      &:before { content: unset; }
+      // title is a self-link for sharing; keep it looking like a heading
+      a { color: inherit; }
+    }
+    ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+    .recipe-labels {
+      display: flex;
+      flex-wrap: wrap;
+      gap: .25rem;
+      margin-bottom: .5rem;
+      font-size: 80%;
+      li {
+        padding: 0 .4rem;
+        border-radius: 3px;
+        background: var(--soft-background);
+      }
+      .recipe-origin { color: var(--alt-header); }
+      .recipe-tag { color: var(--weak-foreground); font-style: italic; }
+    }
+    .recipe-description > :last-child { margin-bottom: .5rem; }
+    .recipe-sources li + li { margin-top: .25rem; }
+    .recipe-unsourced {
+      font-style: italic;
+      color: var(--weak-foreground);
+    }
+  }
+
   // style blockquotes
   blockquote {
     border-left: 3px solid var(--alt-border);

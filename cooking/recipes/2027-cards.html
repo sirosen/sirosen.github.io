@@ -1,0 +1,33 @@
+---
+layout: default
+---
+
+<p><em>Note that this page is only accessible via a direct link.</em></p>
+<p><em>Regional groupings may reflect biases of the anglosphere.</em></p>
+
+<h1>Best & Favorite Dishes</h1>
+
+{% for group in site.data.recipes.groups %}
+{% assign group_slug = group.name | slugify %}
+<section id="{{ group_slug }}" class="recipe-group">
+  <h2>{{ group.name }}</h2>
+  {% if group.dishes %}
+  <div class="recipe-cards">
+    {% for dish in group.dishes %}
+    {% include recipe-card.html dish=dish level=3 %}
+    {% endfor %}
+  </div>
+  {% endif %}
+
+  {% for subgroup in group.subgroups %}
+  <section id="{{ group_slug }}-{{ subgroup.name | slugify }}" class="recipe-subgroup">
+    <h3>{{ subgroup.name }}</h3>
+    <div class="recipe-cards">
+      {% for dish in subgroup.dishes %}
+      {% include recipe-card.html dish=dish level=4 %}
+      {% endfor %}
+    </div>
+  </section>
+  {% endfor %}
+</section>
+{% endfor %}

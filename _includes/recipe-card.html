@@ -1,0 +1,29 @@
+{% comment %}
+  One dish from _data/recipes.yml, rendered as a card.
+  Params: dish, level (heading level for the card title; default 3)
+{% endcomment %}
+{% assign dish = include.dish %}
+{% assign slug = dish.name | slugify %}
+{% assign level = include.level | default: 3 %}
+<article class="recipe-card" id="{{ slug }}">
+  <h{{ level }} class="recipe-card-title"><a href="#{{ slug }}">{{ dish.name }}</a></h{{ level }}>
+  {% if dish.origins or dish.tags %}
+  <ul class="recipe-labels">
+    {% for origin in dish.origins %}<li class="recipe-origin">{{ origin }}</li>{% endfor %}
+    {% for tag in dish.tags %}<li class="recipe-tag">{{ tag }}</li>{% endfor %}
+  </ul>
+  {% endif %}
+
+  {% if dish.description %}
+  <div class="recipe-description">{{ dish.description | markdownify }}</div>
+  {% endif %}
+
+  <ul class="recipe-sources">
+    {% for source in dish.sources %}
+    {% comment %}render inline markdown (links) without the wrapping <p>{% endcomment %}
+    <li>{{ source | markdownify | remove: "<p>" | remove: "</p>" | strip }}</li>
+    {% else %}
+    <li class="recipe-unsourced">No source recorded</li>
+    {% endfor %}
+  </ul>
+</article>
