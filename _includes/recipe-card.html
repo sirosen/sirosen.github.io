@@ -5,7 +5,7 @@
 {% assign dish = include.dish %}
 {% assign slug = dish.name | slugify %}
 {% assign level = include.level | default: 3 %}
-<article class="recipe-card" id="{{ slug }}">
+<article class="recipe-card" id="{{ slug }}"{% if dish.had_by %} data-had-by="{{ dish.had_by | join: ' ' }}"{% endif %}>
   <h{{ level }} class="recipe-card-title"><a href="#{{ slug }}">{{ dish.name }}</a></h{{ level }}>
   {% if dish.origins or dish.tags %}
   <ul class="recipe-labels">
@@ -26,4 +26,8 @@
     <li class="recipe-unsourced">No source recorded</li>
     {% endfor %}
   </ul>
+
+  {% if dish.had_by %}
+  <span class="recipe-had-badge" role="img" aria-label="You've had this" title="You've had this">⭐</span>
+  {% endif %}
 </article>

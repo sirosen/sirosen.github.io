@@ -540,6 +540,7 @@ code, pre {
     border-left: 3px solid var(--border);
     border-radius: 4px;
     break-inside: avoid;
+    position: relative;
     // highlight the card linked to, e.g. /cooking/recipes/2027-cards#khachapuri
     &:target { outline: 2px solid var(--active-section); }
 
@@ -569,10 +570,22 @@ code, pre {
       .recipe-tag { color: var(--weak-foreground); font-style: italic; }
     }
     .recipe-description > :last-child { margin-bottom: .5rem; }
-    .recipe-sources li + li { margin-top: .25rem; }
-    .recipe-unsourced {
+    .recipe-sources {
       font-style: italic;
-      color: var(--weak-foreground);
+      li + li { margin-top: .25rem; }
+    }
+    .recipe-unsourced { color: var(--weak-foreground); }
+
+    // "you've had this" marker, shown for ?u=<id> links (see 2027-cards.html)
+    &.recipe-had { padding-bottom: 1.75rem; }
+    .recipe-had-badge { display: none; }
+    &.recipe-had .recipe-had-badge {
+      display: block;
+      position: absolute;
+      right: .5rem;
+      bottom: .5rem;
+      font-size: 1.25rem;
+      line-height: 1;
     }
   }
 

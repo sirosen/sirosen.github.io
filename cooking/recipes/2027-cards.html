@@ -4,6 +4,7 @@ layout: default
 
 <p><em>Note that this page is only accessible via a direct link.</em></p>
 <p><em>Regional groupings may reflect biases of the anglosphere.</em></p>
+<p id="recipe-had-key" hidden>⭐ = you've had this</p>
 
 <h1>Best & Favorite Dishes</h1>
 
@@ -31,3 +32,14 @@ layout: default
   {% endfor %}
 </section>
 {% endfor %}
+
+<script>
+  var recipeUser = new URLSearchParams(window.location.search).get("u");
+  if (recipeUser && /^\w+$/.test(recipeUser)) {
+    document.getElementById("recipe-had-key").hidden = false;
+    var hadCards = document.querySelectorAll('.recipe-card[data-had-by~="' + recipeUser + '"]');
+    for (var i = 0; i < hadCards.length; i++) {
+      hadCards[i].classList.add("recipe-had");
+    }
+  }
+</script>
