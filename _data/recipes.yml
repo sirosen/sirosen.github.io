@@ -21,16 +21,59 @@
 groups:
   - name: France
     dishes:
-      - name: Pot roast (pot-au-feu)
+      - name: Boeuf en daube à la provençale
         origins: [French]
+        description: |
+          A large cut of beef marinated in red wine, browned and braised with
+          beef stock, marinade liquid, and tomatoes.
         had_by: [0]
         sources:
           - Julia Child
-      - name: Pork roast
+      - name: Rôti de porc
         origins: [French]
+        description: |
+          Preparations for loin, shoulder, and rib cuts. The preceding marinades
+          also work excellently for chops.
         had_by: [0]
         sources:
-          - Julia Child
+          - Julia Child, Vol 1, pg 378
+      - name: Poulet rôti
+        origins: [French]
+        description: |
+          Technically demanding, but worth it. For crispy skin, this recipe
+          calls for frequent turning and basting.
+        had_by: [0]
+        sources:
+          - Julia Child, Vol 1, pg 240
+      - name: Bifteck haché à la lyonnaise
+        origins: [French]
+        description: |
+          A "burger", yes, but not a sandwich. Beef and onion, finished with a
+          pan sauce.
+        sources:
+          - Julia Child, Vol 1, pg 301
+      - name: Navets à l'étuvée
+        origins: [French]
+        description: |
+          Turnips braised in butter.
+          Good for turnip lovers, bad for turnip haters.
+        sources:
+          - Julia Child, Vol 1, pg 486
+      - name: Gratin dauphinois
+        origins: [French]
+        description: |
+          Scalloped potatoes with milk, swiss cheese, and garlic.
+        sources:
+          - Julia Child, Vol 1, pg 523
+      - name: Gâteau à l'orange
+        origins: [French]
+        description: |
+          A sponge with orange juice and zest. May be filled with
+          orange-butter (technically a rich curd).
+        tags: [dessert]
+        had_by: [0]
+        sources:
+          - Julia Child, Vol 1, pg 671
       - name: Poached pears in wine
         origins: [French]
         tags: [dessert]
@@ -95,6 +138,14 @@ groups:
         had_by: [0]
         sources:
           - Penelope Casas
+      - name: Basque cheesecake
+        origins: [Spanish, Basque]
+        description: |
+          I own a springform pan solely in order to make this cake. Worth it.
+        tags: [dessert]
+        had_by: [0]
+        sources:
+          - Borja Sotomayor; <a href="https://borja.recipes/tarta-de-queso/">borja.recipes</a>
 
   - name: Italy
     dishes:
@@ -203,6 +254,13 @@ groups:
         had_by: [0]
         sources:
           - Masaharu Morimoto
+      - name: Nitsuke
+        origins: [Japanese]
+        description: |
+          Cod or other delicate fish, braised with soy and mirin.
+        had_by: [0]
+        sources:
+          - Masaharu Morimoto
       - name: Chicken teriyaki
         origins: [Japanese]
         had_by: [0, 1, 2]
@@ -246,6 +304,14 @@ groups:
         had_by: [0]
         sources:
           - Maangchi
+      - name: Bibimbap
+        origins: [Korean]
+        description: |
+          Technically a variety of dishes of "mixed rice". Kenji's instructions
+          have treated me very well.
+        had_by: [0]
+        sources:
+          - J. Kenji López-Alt
 
   - name: China
     dishes:
@@ -390,12 +456,31 @@ groups:
           - Diana Kennedy
       - name: Salsa de chile de árbol
         origins: [Mexican]
+        description: |
+          Árbol chiles are intensely spicy, with a slightly smoky and fruity
+          character. This salsa tempers them with roasted tomatillo and tomato.
+        had_by: [0]
+        sources:
+          - Diana Kennedy
+      - name: Salsa verde
+        origins: [Mexican]
+        description: |
+          Among salsa verdes, this one is unusually well-balanced: fruity,
+          sweet, spicy, and sour.
         had_by: [0]
         sources:
           - Diana Kennedy
       - name: Flank steak tacos
         origins: [Tex-Mex]
         had_by: [0]
+      - name: Nopales al vapor
+        origins: [Mexican]
+        description: |
+          Chopped nopales (cactus paddles) sauteed with garlic, onion, and
+          mexican oregano. Excellent in a corn tortilla.
+        had_by: [0]
+        sources:
+          - Diana Kennedy
 
   - name: Peru
     dishes:
@@ -411,6 +496,10 @@ groups:
           - Felipe Rojas-Lombardi
       - name: Anticuchos (beef heart skewers)
         origins: [Peruvian]
+        tags: [small-bite]
+        description: |
+          Beef heart, seasoned with an flavored oil of achiote and arbol chiles, then
+          grilled or cooked in an iron pan.
         sources:
           - Felipe Rojas-Lombardi
 
@@ -418,5 +507,16 @@ groups:
     dishes:
       - name: Gruyère mac & cheese
         had_by: [0]
+        description: |
+          Uses a mornay sauce, made with grated cheddar and gruyère, and
+          finished under the broiler with a topping of panko and parmesan.
       - name: Roast rack of lamb
+        description: |
+          Roasted in the oven with salt, pepper, garlic, and rosemary. Best with
+          boiled potatoes and a light salad.
         had_by: [0, 1, 2, 3, 4]
+      - name: Pan fried Krispy Kreme
+        tags: [dessert]
+        description: |
+          An obscenity. Perverse. Absolutely delicious.
+        had_by: [0]
